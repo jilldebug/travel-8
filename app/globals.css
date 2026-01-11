@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 隱藏捲軸但保持功能，讓手機畫面更像 App */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 讓 iOS 點擊時不會有灰色背景 */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
